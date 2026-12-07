@@ -1,0 +1,57 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "discountPercentage": 10.48,
+            "rating": 2.56
+        },
+        {
+            "id": 2,
+            "discountPercentage": 18.19,
+            "rating": 2.86
+        },
+        {
+            "id": 3,
+            "discountPercentage": 9.84,
+            "rating": 4.64
+        },
+        {
+            "id": 4,
+            "discountPercentage": 12.16,
+            "rating": 4.36
+        },
+        {
+            "id": 5,
+            "discountPercentage": 11.44,
+            "rating": 4.32
+        },
+        {
+            "id": 6,
+            "discountPercentage": 1.89,
+            "rating": 4.37
+        },
+        {
+            "id": 7,
+            "discountPercentage": 16.51,
+            "rating": 4.26
+        },
+        {
+            "id": 8,
+            "discountPercentage": 14.72,
+            "rating": 3.8
+        },
+        {
+            "id": 9,
+            "discountPercentage": 0.62,
+            "rating": 3.96
+        },
+        {
+            "id": 10,
+            "discountPercentage": 14.39,
+            "rating": 2.74
+        }
+    ],
+    "total": 194,
+    "skip": 0,
+    "limit": 10
+}
