@@ -1,0 +1,60 @@
+{
+  "source": "https://dummyjson.com/products",
+  "collected_at": "2026-12-14T20:39:06",
+  "params": {
+    "page_size": 30,
+    "max_records": 500,
+    "pause_sec": 1.0,
+    "fields": [
+      "id",
+      "title",
+      "category",
+      "brand",
+      "price",
+      "discountPercentage",
+      "rating",
+      "stock"
+    ],
+    "timeout_sec": 10
+  },
+  "total_in_api": 194,
+  "rows_saved": 194,
+  "requests": [
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=0&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=30&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=60&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=90&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=120&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=150&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    },
+    {
+      "url": "https://dummyjson.com/products?limit=30&skip=180&select=id%2Ctitle%2Ccategory%2Cbrand%2Cprice%2CdiscountPercentage%2Crating%2Cstock",
+      "status": 200,
+      "attempt": 1
+    }
+  ],
+  "file": "products_2026-12-14_20-39-16.csv"
+}
