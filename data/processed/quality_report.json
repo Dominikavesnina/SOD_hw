@@ -1,0 +1,33 @@
+{
+  "input_rows": 194,
+  "output_rows": 194,
+  "exact_duplicates_in_raw": 0,
+  "missing_values_in_raw": {
+    "id": 0,
+    "title": 0,
+    "category": 0,
+    "brand": 92,
+    "price": 0,
+    "discountPercentage": 0,
+    "rating": 0,
+    "stock": 0
+  },
+  "id_unique": true,
+  "critical_fields_complete": true,
+  "categories": 24,
+  "brand_missing_rows": 92,
+  "price_outliers": 30,
+  "discount_min": 0.04,
+  "discount_max": 19.61,
+  "rating_min": 2.51,
+  "rating_max": 4.99,
+  "checks": [
+    "result_not_empty",
+    "critical_fields_not_null",
+    "id_unique",
+    "discount_and_rating_in_range",
+    "known_categories",
+    "discounted_price_not_above_price",
+    "share_of_rows_left"
+  ]
+}
